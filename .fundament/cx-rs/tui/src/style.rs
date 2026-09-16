@@ -80,7 +80,7 @@ pub(crate) fn user_message_bg_rgb(terminal_bg: (u8, u8, u8)) -> (u8, u8, u8) {
     let (top, alpha) = if is_light(terminal_bg) {
         ((0, 0, 0), 0.04)
     } else {
-        ((255, 255, 255), 0.12)
+        ((0, 0, 0), 0.04)
     };
     blend(top, terminal_bg, alpha)
 }
