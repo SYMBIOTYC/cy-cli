@@ -76,3 +76,18 @@ See `packaging/macos/cy_bridge.README.md` in
 Apache-2.0. See `LICENSE` (in `.fundament/cx-rs/`) and `NOTICE` (in
 the repo root) for the full text and the upstream attribution.
 
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY / Cyborg coding-agent sector mapping: **UNMAPPED** — no CY-specific sector page is present in the verified Cloud Wiki tree or public component catalog.
+- Related release and bridge documentation: [CY-CLI Releases](https://github.com/SYMBIOTYC/CY_CLI) and [macOS CY Bridge reference](https://github.com/SYMBIOTYC/CY_CLI/blob/main/packaging/macos/cy_bridge.README.md)
+
+### Ownership
+- Public platform API contracts: SYMBIOTYC/CLOUD
+- CY CLI implementation: this repository
+- Release packaging and macOS bridge: SYMBIOTYC/CY_CLI
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
